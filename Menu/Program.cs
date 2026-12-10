@@ -1,4 +1,4 @@
-﻿using TestMenu;
+using TestMenu;
 
 namespace Menu
 {
@@ -8,8 +8,8 @@ namespace Menu
         {
             Menu menu = new Menu();
 
-            menu.Add(new Item1("0 пункт"));
-            menu.Add(new Item2("1 пункт"));
+            menu.Add(new ItemPlay("Запуск игры"));
+            menu.Add(new ItemExit("Выход"));
 
             menu.Run();
         }

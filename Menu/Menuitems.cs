@@ -1,33 +1,38 @@
-﻿namespace TestMenu
+using igra;
+
+namespace TestMenu
 {
-    public class Item1 : MenuItem
+    // запуск игры
+    public class ItemPlay : MenuItem
     {
-
-        public Item1(string name)
+        public ItemPlay(string name)
         {
             Title = name;
         }
 
         public override void Execute()
         {
+            Game game = new Game();
 
-            Console.WriteLine("11");
+            game.Run();
+
+            Console.WriteLine();
+            Console.WriteLine("Нажмите любую клавишу, чтобы вернуться в меню...");
+            Console.ReadKey();
         }
     }
 
-    public class Item2 : MenuItem
+    // выход из программы
+    public class ItemExit : MenuItem
     {
-
-        public Item2(string name)
+        public ItemExit(string name)
         {
             Title = name;
         }
 
         public override void Execute()
         {
-            Console.WriteLine("22");
+            Environment.Exit(0);
         }
     }
-
-    
 }

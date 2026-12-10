@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Linq;
@@ -97,7 +97,9 @@ namespace igra
 
         public void Run()
         {
-            string filePath = "map.txt";
+            // карта всегда лежит рядом с exe, независимо от того,
+            // откуда запустили программу
+            string filePath = Path.Combine(AppContext.BaseDirectory, "map.txt");
 
             char[,] map = LoadMap(filePath);
 

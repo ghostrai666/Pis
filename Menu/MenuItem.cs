@@ -4,4 +4,3 @@
     public abstract void Execute();
 }
 
-// тест ввод

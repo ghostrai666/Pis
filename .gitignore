@@ -361,3 +361,65 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# ============================================================
+# Дописано вручную для этого проекта
+# ============================================================
+
+# Результаты сборки
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+publish/
+out/
+artifacts/
+
+# Настройки IDE и пользователя
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+*.rsuser
+
+# Готовые бинарники: в git не храним, выкладываем через GitHub Releases
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.nupkg
+*.snupkg
+
+# Артефакты тестов и покрытия
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+
+# Временные и служебные файлы
+*.log
+*.tmp
+*.bak
+*.cache
+*.binlog
+*.zip
+*.7z
+*.rar
+Thumbs.db
+desktop.ini
+.DS_Store

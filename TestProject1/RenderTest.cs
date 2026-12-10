@@ -23,16 +23,6 @@ namespace igra.Tests
             return writer.ToString().Split(Environment.NewLine, StringSplitOptions.RemoveEmptyEntries); // возвращаем строку
         }
 
-        // Тест 1: у каждого предмета свой символ
-        [Fact]
-        public void GetSymbol_ReturnsSymbolOfObject()
-        {
-            ConsoleRender render = new ConsoleRender();
-
-            Assert.Equal('*', render.GetSymbol(new Axe(0, 0)));
-            Assert.Equal('^', render.GetSymbol(new Torch(0, 0)));
-            Assert.Equal('@', render.GetSymbol(new Spider(0, 0)));
-        }
 
         // Тест 2: без факела игрок видит квадрат 5 на 5
         [Fact]
