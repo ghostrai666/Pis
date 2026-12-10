@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
@@ -9,7 +9,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\igra\igra.csproj" />
-    <ProjectReference Include="..\TestProject1\Tests.csproj" />
   </ItemGroup>
 
 </Project>

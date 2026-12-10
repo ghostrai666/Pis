@@ -1,42 +1,10 @@
 # INSTALL — установка, запуск, тесты, сборка
 
-## 
-
 ## Запуск приложения
 
 Способ 1 - Откройте `Pis.slnx`, в обозревателе решений назначить Menu запускаемым файлом
 
-способ 2 - готовый exe. Вставить в powershell следующую команду
-
-```powershell
-dotnet build Pis.slnx
-.\\Menu\\bin\\Debug\\net10.0\\Menu.exe
-```
-
-## Запуск тестов
-
-Все тесты:
-
-```powershell
-dotnet test
-```
-
-Только игровая логика:
-
-```powershell
-dotnet test --filter "FullyQualifiedName\~LoadMapTests"
-```
-
-Только отрисовка:
-
-```powershell
-dotnet test --filter "FullyQualifiedName\~ConsoleRenderTests"
-```
-
-Тесты работают с временными файлами карт в рабочей папке и удаляют их за собой,
-поэтому репозиторий после прогона остаётся чистым.
-
-## 
+способ 2 - готовый exe. Скачать архив из Releases
 
 ## Сборка и компиляция exe
 
