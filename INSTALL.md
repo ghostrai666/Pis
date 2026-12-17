@@ -22,3 +22,5 @@ dotnet publish Menu/Menu.csproj -c Release -r win-x64 -p:PublishAot=true -p:Stri
 
 Результат — `publish\\Menu.exe`. Рядом с ним должен лежать `map.txt`.
 
+
+Или скачайте во вкладке релизов 
