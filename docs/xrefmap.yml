@@ -1,0 +1,413 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: Menu
+  name: Menu
+  href: Menu.html
+  commentId: N:Menu
+  fullName: Menu
+  nameWithType: Menu
+- uid: Menu.Menu
+  name: Menu
+  href: Menu.Menu.html
+  commentId: T:Menu.Menu
+  fullName: Menu.Menu
+  nameWithType: Menu
+- uid: Menu.Menu.Add(MenuItem)
+  name: Add(MenuItem)
+  href: Menu.Menu.html#Menu_Menu_Add_MenuItem_
+  commentId: M:Menu.Menu.Add(MenuItem)
+  fullName: Menu.Menu.Add(MenuItem)
+  nameWithType: Menu.Add(MenuItem)
+- uid: Menu.Menu.Add*
+  name: Add
+  href: Menu.Menu.html#Menu_Menu_Add_
+  commentId: Overload:Menu.Menu.Add
+  isSpec: "True"
+  fullName: Menu.Menu.Add
+  nameWithType: Menu.Add
+- uid: Menu.Menu.Run
+  name: Run()
+  href: Menu.Menu.html#Menu_Menu_Run
+  commentId: M:Menu.Menu.Run
+  fullName: Menu.Menu.Run()
+  nameWithType: Menu.Run()
+- uid: Menu.Menu.Run*
+  name: Run
+  href: Menu.Menu.html#Menu_Menu_Run_
+  commentId: Overload:Menu.Menu.Run
+  isSpec: "True"
+  fullName: Menu.Menu.Run
+  nameWithType: Menu.Run
+- uid: TestMenu
+  name: TestMenu
+  href: TestMenu.html
+  commentId: N:TestMenu
+  fullName: TestMenu
+  nameWithType: TestMenu
+- uid: TestMenu.ItemExit
+  name: ItemExit
+  href: TestMenu.ItemExit.html
+  commentId: T:TestMenu.ItemExit
+  fullName: TestMenu.ItemExit
+  nameWithType: ItemExit
+- uid: TestMenu.ItemExit.#ctor(System.String)
+  name: ItemExit(string)
+  href: TestMenu.ItemExit.html#TestMenu_ItemExit__ctor_System_String_
+  commentId: M:TestMenu.ItemExit.#ctor(System.String)
+  name.vb: New(String)
+  fullName: TestMenu.ItemExit.ItemExit(string)
+  fullName.vb: TestMenu.ItemExit.New(String)
+  nameWithType: ItemExit.ItemExit(string)
+  nameWithType.vb: ItemExit.New(String)
+- uid: TestMenu.ItemExit.#ctor*
+  name: ItemExit
+  href: TestMenu.ItemExit.html#TestMenu_ItemExit__ctor_
+  commentId: Overload:TestMenu.ItemExit.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: TestMenu.ItemExit.ItemExit
+  fullName.vb: TestMenu.ItemExit.New
+  nameWithType: ItemExit.ItemExit
+  nameWithType.vb: ItemExit.New
+- uid: TestMenu.ItemExit.Execute
+  name: Execute()
+  href: TestMenu.ItemExit.html#TestMenu_ItemExit_Execute
+  commentId: M:TestMenu.ItemExit.Execute
+  fullName: TestMenu.ItemExit.Execute()
+  nameWithType: ItemExit.Execute()
+- uid: TestMenu.ItemExit.Execute*
+  name: Execute
+  href: TestMenu.ItemExit.html#TestMenu_ItemExit_Execute_
+  commentId: Overload:TestMenu.ItemExit.Execute
+  isSpec: "True"
+  fullName: TestMenu.ItemExit.Execute
+  nameWithType: ItemExit.Execute
+- uid: TestMenu.ItemPlay
+  name: ItemPlay
+  href: TestMenu.ItemPlay.html
+  commentId: T:TestMenu.ItemPlay
+  fullName: TestMenu.ItemPlay
+  nameWithType: ItemPlay
+- uid: TestMenu.ItemPlay.#ctor(System.String)
+  name: ItemPlay(string)
+  href: TestMenu.ItemPlay.html#TestMenu_ItemPlay__ctor_System_String_
+  commentId: M:TestMenu.ItemPlay.#ctor(System.String)
+  name.vb: New(String)
+  fullName: TestMenu.ItemPlay.ItemPlay(string)
+  fullName.vb: TestMenu.ItemPlay.New(String)
+  nameWithType: ItemPlay.ItemPlay(string)
+  nameWithType.vb: ItemPlay.New(String)
+- uid: TestMenu.ItemPlay.#ctor*
+  name: ItemPlay
+  href: TestMenu.ItemPlay.html#TestMenu_ItemPlay__ctor_
+  commentId: Overload:TestMenu.ItemPlay.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: TestMenu.ItemPlay.ItemPlay
+  fullName.vb: TestMenu.ItemPlay.New
+  nameWithType: ItemPlay.ItemPlay
+  nameWithType.vb: ItemPlay.New
+- uid: TestMenu.ItemPlay.Execute
+  name: Execute()
+  href: TestMenu.ItemPlay.html#TestMenu_ItemPlay_Execute
+  commentId: M:TestMenu.ItemPlay.Execute
+  fullName: TestMenu.ItemPlay.Execute()
+  nameWithType: ItemPlay.Execute()
+- uid: TestMenu.ItemPlay.Execute*
+  name: Execute
+  href: TestMenu.ItemPlay.html#TestMenu_ItemPlay_Execute_
+  commentId: Overload:TestMenu.ItemPlay.Execute
+  isSpec: "True"
+  fullName: TestMenu.ItemPlay.Execute
+  nameWithType: ItemPlay.Execute
+- uid: igra
+  name: igra
+  href: igra.html
+  commentId: N:igra
+  fullName: igra
+  nameWithType: igra
+- uid: igra.Axe
+  name: Axe
+  href: igra.Axe.html
+  commentId: T:igra.Axe
+  fullName: igra.Axe
+  nameWithType: Axe
+- uid: igra.Axe.#ctor(System.Int32,System.Int32)
+  name: Axe(int, int)
+  href: igra.Axe.html#igra_Axe__ctor_System_Int32_System_Int32_
+  commentId: M:igra.Axe.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: igra.Axe.Axe(int, int)
+  fullName.vb: igra.Axe.New(Integer, Integer)
+  nameWithType: Axe.Axe(int, int)
+  nameWithType.vb: Axe.New(Integer, Integer)
+- uid: igra.Axe.#ctor*
+  name: Axe
+  href: igra.Axe.html#igra_Axe__ctor_
+  commentId: Overload:igra.Axe.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: igra.Axe.Axe
+  fullName.vb: igra.Axe.New
+  nameWithType: Axe.Axe
+  nameWithType.vb: Axe.New
+- uid: igra.ConsoleRender
+  name: ConsoleRender
+  href: igra.ConsoleRender.html
+  commentId: T:igra.ConsoleRender
+  fullName: igra.ConsoleRender
+  nameWithType: ConsoleRender
+- uid: igra.ConsoleRender.Draw(System.Char[0:,0:],igra.Player,System.Collections.Generic.List{igra.GameObject})
+  name: Draw(char[,], Player, List<GameObject>)
+  href: igra.ConsoleRender.html#igra_ConsoleRender_Draw_System_Char_0__0___igra_Player_System_Collections_Generic_List_igra_GameObject__
+  commentId: M:igra.ConsoleRender.Draw(System.Char[0:,0:],igra.Player,System.Collections.Generic.List{igra.GameObject})
+  name.vb: Draw(Char(,), Player, List(Of GameObject))
+  fullName: igra.ConsoleRender.Draw(char[,], igra.Player, System.Collections.Generic.List<igra.GameObject>)
+  fullName.vb: igra.ConsoleRender.Draw(Char(,), igra.Player, System.Collections.Generic.List(Of igra.GameObject))
+  nameWithType: ConsoleRender.Draw(char[,], Player, List<GameObject>)
+  nameWithType.vb: ConsoleRender.Draw(Char(,), Player, List(Of GameObject))
+- uid: igra.ConsoleRender.Draw*
+  name: Draw
+  href: igra.ConsoleRender.html#igra_ConsoleRender_Draw_
+  commentId: Overload:igra.ConsoleRender.Draw
+  isSpec: "True"
+  fullName: igra.ConsoleRender.Draw
+  nameWithType: ConsoleRender.Draw
+- uid: igra.ConsoleRender.GetSymbol(igra.GameObject)
+  name: GetSymbol(GameObject)
+  href: igra.ConsoleRender.html#igra_ConsoleRender_GetSymbol_igra_GameObject_
+  commentId: M:igra.ConsoleRender.GetSymbol(igra.GameObject)
+  fullName: igra.ConsoleRender.GetSymbol(igra.GameObject)
+  nameWithType: ConsoleRender.GetSymbol(GameObject)
+- uid: igra.ConsoleRender.GetSymbol*
+  name: GetSymbol
+  href: igra.ConsoleRender.html#igra_ConsoleRender_GetSymbol_
+  commentId: Overload:igra.ConsoleRender.GetSymbol
+  isSpec: "True"
+  fullName: igra.ConsoleRender.GetSymbol
+  nameWithType: ConsoleRender.GetSymbol
+- uid: igra.Game
+  name: Game
+  href: igra.Game.html
+  commentId: T:igra.Game
+  fullName: igra.Game
+  nameWithType: Game
+- uid: igra.Game.LoadMap(System.Char[0:,0:])
+  name: LoadMap(char[,])
+  href: igra.Game.html#igra_Game_LoadMap_System_Char_0__0___
+  commentId: M:igra.Game.LoadMap(System.Char[0:,0:])
+  name.vb: LoadMap(Char(,))
+  fullName: igra.Game.LoadMap(char[,])
+  fullName.vb: igra.Game.LoadMap(Char(,))
+  nameWithType: Game.LoadMap(char[,])
+  nameWithType.vb: Game.LoadMap(Char(,))
+- uid: igra.Game.LoadMap(System.String)
+  name: LoadMap(string)
+  href: igra.Game.html#igra_Game_LoadMap_System_String_
+  commentId: M:igra.Game.LoadMap(System.String)
+  name.vb: LoadMap(String)
+  fullName: igra.Game.LoadMap(string)
+  fullName.vb: igra.Game.LoadMap(String)
+  nameWithType: Game.LoadMap(string)
+  nameWithType.vb: Game.LoadMap(String)
+- uid: igra.Game.LoadMap*
+  name: LoadMap
+  href: igra.Game.html#igra_Game_LoadMap_
+  commentId: Overload:igra.Game.LoadMap
+  isSpec: "True"
+  fullName: igra.Game.LoadMap
+  nameWithType: Game.LoadMap
+- uid: igra.Game.Run
+  name: Run()
+  href: igra.Game.html#igra_Game_Run
+  commentId: M:igra.Game.Run
+  fullName: igra.Game.Run()
+  nameWithType: Game.Run()
+- uid: igra.Game.Run*
+  name: Run
+  href: igra.Game.html#igra_Game_Run_
+  commentId: Overload:igra.Game.Run
+  isSpec: "True"
+  fullName: igra.Game.Run
+  nameWithType: Game.Run
+- uid: igra.GameObject
+  name: GameObject
+  href: igra.GameObject.html
+  commentId: T:igra.GameObject
+  fullName: igra.GameObject
+  nameWithType: GameObject
+- uid: igra.GameObject.#ctor(System.Int32,System.Int32)
+  name: GameObject(int, int)
+  href: igra.GameObject.html#igra_GameObject__ctor_System_Int32_System_Int32_
+  commentId: M:igra.GameObject.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: igra.GameObject.GameObject(int, int)
+  fullName.vb: igra.GameObject.New(Integer, Integer)
+  nameWithType: GameObject.GameObject(int, int)
+  nameWithType.vb: GameObject.New(Integer, Integer)
+- uid: igra.GameObject.#ctor*
+  name: GameObject
+  href: igra.GameObject.html#igra_GameObject__ctor_
+  commentId: Overload:igra.GameObject.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: igra.GameObject.GameObject
+  fullName.vb: igra.GameObject.New
+  nameWithType: GameObject.GameObject
+  nameWithType.vb: GameObject.New
+- uid: igra.GameObject.Symbol
+  name: Symbol
+  href: igra.GameObject.html#igra_GameObject_Symbol
+  commentId: F:igra.GameObject.Symbol
+  fullName: igra.GameObject.Symbol
+  nameWithType: GameObject.Symbol
+- uid: igra.GameObject.X
+  name: X
+  href: igra.GameObject.html#igra_GameObject_X
+  commentId: F:igra.GameObject.X
+  fullName: igra.GameObject.X
+  nameWithType: GameObject.X
+- uid: igra.GameObject.Y
+  name: Y
+  href: igra.GameObject.html#igra_GameObject_Y
+  commentId: F:igra.GameObject.Y
+  fullName: igra.GameObject.Y
+  nameWithType: GameObject.Y
+- uid: igra.Item
+  name: Item
+  href: igra.Item.html
+  commentId: T:igra.Item
+  fullName: igra.Item
+  nameWithType: Item
+- uid: igra.Item.#ctor(System.Int32,System.Int32)
+  name: Item(int, int)
+  href: igra.Item.html#igra_Item__ctor_System_Int32_System_Int32_
+  commentId: M:igra.Item.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: igra.Item.Item(int, int)
+  fullName.vb: igra.Item.New(Integer, Integer)
+  nameWithType: Item.Item(int, int)
+  nameWithType.vb: Item.New(Integer, Integer)
+- uid: igra.Item.#ctor*
+  name: Item
+  href: igra.Item.html#igra_Item__ctor_
+  commentId: Overload:igra.Item.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: igra.Item.Item
+  fullName.vb: igra.Item.New
+  nameWithType: Item.Item
+  nameWithType.vb: Item.New
+- uid: igra.Player
+  name: Player
+  href: igra.Player.html
+  commentId: T:igra.Player
+  fullName: igra.Player
+  nameWithType: Player
+- uid: igra.Player.#ctor(System.Int32,System.Int32)
+  name: Player(int, int)
+  href: igra.Player.html#igra_Player__ctor_System_Int32_System_Int32_
+  commentId: M:igra.Player.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: igra.Player.Player(int, int)
+  fullName.vb: igra.Player.New(Integer, Integer)
+  nameWithType: Player.Player(int, int)
+  nameWithType.vb: Player.New(Integer, Integer)
+- uid: igra.Player.#ctor*
+  name: Player
+  href: igra.Player.html#igra_Player__ctor_
+  commentId: Overload:igra.Player.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: igra.Player.Player
+  fullName.vb: igra.Player.New
+  nameWithType: Player.Player
+  nameWithType.vb: Player.New
+- uid: igra.Player.HasAxe
+  name: HasAxe
+  href: igra.Player.html#igra_Player_HasAxe
+  commentId: F:igra.Player.HasAxe
+  fullName: igra.Player.HasAxe
+  nameWithType: Player.HasAxe
+- uid: igra.Player.HasTorch
+  name: HasTorch
+  href: igra.Player.html#igra_Player_HasTorch
+  commentId: F:igra.Player.HasTorch
+  fullName: igra.Player.HasTorch
+  nameWithType: Player.HasTorch
+- uid: igra.Player.Inventory
+  name: Inventory
+  href: igra.Player.html#igra_Player_Inventory
+  commentId: F:igra.Player.Inventory
+  fullName: igra.Player.Inventory
+  nameWithType: Player.Inventory
+- uid: igra.Player.View
+  name: View
+  href: igra.Player.html#igra_Player_View
+  commentId: P:igra.Player.View
+  fullName: igra.Player.View
+  nameWithType: Player.View
+- uid: igra.Player.View*
+  name: View
+  href: igra.Player.html#igra_Player_View_
+  commentId: Overload:igra.Player.View
+  isSpec: "True"
+  fullName: igra.Player.View
+  nameWithType: Player.View
+- uid: igra.Program
+  name: Program
+  href: igra.Program.html
+  commentId: T:igra.Program
+  fullName: igra.Program
+  nameWithType: Program
+- uid: igra.Spider
+  name: Spider
+  href: igra.Spider.html
+  commentId: T:igra.Spider
+  fullName: igra.Spider
+  nameWithType: Spider
+- uid: igra.Spider.#ctor(System.Int32,System.Int32)
+  name: Spider(int, int)
+  href: igra.Spider.html#igra_Spider__ctor_System_Int32_System_Int32_
+  commentId: M:igra.Spider.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: igra.Spider.Spider(int, int)
+  fullName.vb: igra.Spider.New(Integer, Integer)
+  nameWithType: Spider.Spider(int, int)
+  nameWithType.vb: Spider.New(Integer, Integer)
+- uid: igra.Spider.#ctor*
+  name: Spider
+  href: igra.Spider.html#igra_Spider__ctor_
+  commentId: Overload:igra.Spider.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: igra.Spider.Spider
+  fullName.vb: igra.Spider.New
+  nameWithType: Spider.Spider
+  nameWithType.vb: Spider.New
+- uid: igra.Torch
+  name: Torch
+  href: igra.Torch.html
+  commentId: T:igra.Torch
+  fullName: igra.Torch
+  nameWithType: Torch
+- uid: igra.Torch.#ctor(System.Int32,System.Int32)
+  name: Torch(int, int)
+  href: igra.Torch.html#igra_Torch__ctor_System_Int32_System_Int32_
+  commentId: M:igra.Torch.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: igra.Torch.Torch(int, int)
+  fullName.vb: igra.Torch.New(Integer, Integer)
+  nameWithType: Torch.Torch(int, int)
+  nameWithType.vb: Torch.New(Integer, Integer)
+- uid: igra.Torch.#ctor*
+  name: Torch
+  href: igra.Torch.html#igra_Torch__ctor_
+  commentId: Overload:igra.Torch.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: igra.Torch.Torch
+  fullName.vb: igra.Torch.New
+  nameWithType: Torch.Torch
+  nameWithType.vb: Torch.New

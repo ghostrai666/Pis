@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: TestMenu
+  commentId: N:TestMenu
+  id: TestMenu
+  children:
+  - TestMenu.ItemExit
+  - TestMenu.ItemPlay
+  langs:
+  - csharp
+  - vb
+  name: TestMenu
+  nameWithType: TestMenu
+  fullName: TestMenu
+  type: Namespace
+  assemblies:
+  - Menu
+references:
+- uid: TestMenu.ItemPlay
+  commentId: T:TestMenu.ItemPlay
+  href: TestMenu.ItemPlay.html
+  name: ItemPlay
+  nameWithType: ItemPlay
+  fullName: TestMenu.ItemPlay
+- uid: TestMenu.ItemExit
+  commentId: T:TestMenu.ItemExit
+  href: TestMenu.ItemExit.html
+  name: ItemExit
+  nameWithType: ItemExit
+  fullName: TestMenu.ItemExit

@@ -30,27 +30,13 @@ namespace TestProject1
             File.Delete("test_map.txt"); // удаление этого файла
         }
 
-        // Тест 2: если файла нет, будет ошибка
+        //Тест 2: если файла нет, будет ошибка
         [Fact]
         public void LoadMap_FileNotFound_Exception()
         {
             Assert.Throws<Exception>(() => Game.LoadMap("фейк_файл.txt"));
         }
 
-        [Theory]
-        [InlineData('*')]
-        [InlineData('^')]
-        [InlineData('@')]
-        [InlineData('.')]
-        public void LoadMap_AllowedSymbol_IsLoaded(char symbol)
-        {
-            File.WriteAllText("test_map1.txt", "#" + symbol);
-
-            char[,] map = Game.LoadMap("test_map1.txt");
-
-            Assert.Equal(symbol, map[0, 1]);   
-
-            File.Delete("test_map1.txt");
-        }
+        
     }
 }

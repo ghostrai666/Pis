@@ -1,0 +1,51 @@
+### YamlMime:TableOfContent
+items:
+- uid: igra
+  name: igra
+  type: Namespace
+  items:
+  - uid: igra.Axe
+    name: Axe
+    type: Class
+  - uid: igra.ConsoleRender
+    name: ConsoleRender
+    type: Class
+  - uid: igra.Game
+    name: Game
+    type: Class
+  - uid: igra.GameObject
+    name: GameObject
+    type: Class
+  - uid: igra.Item
+    name: Item
+    type: Class
+  - uid: igra.Player
+    name: Player
+    type: Class
+  - uid: igra.Program
+    name: Program
+    type: Class
+  - uid: igra.Spider
+    name: Spider
+    type: Class
+  - uid: igra.Torch
+    name: Torch
+    type: Class
+- uid: Menu
+  name: Menu
+  type: Namespace
+  items:
+  - uid: Menu.Menu
+    name: Menu
+    type: Class
+- uid: TestMenu
+  name: TestMenu
+  type: Namespace
+  items:
+  - uid: TestMenu.ItemExit
+    name: ItemExit
+    type: Class
+  - uid: TestMenu.ItemPlay
+    name: ItemPlay
+    type: Class
+memberLayout: SamePage

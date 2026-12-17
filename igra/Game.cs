@@ -5,12 +5,28 @@ using System.Linq;
 
 namespace igra
 {
+    /// <summary>
+    /// Игра: загружает карту, создаёт объекты и запускает отрисовку.
+    /// </summary>
     public class Game
     {
+        /// <summary>
+        /// Игрок (символ <c>#</c>).
+        /// </summary>
         Player player;
+        /// <summary>
+        /// Отрисовщик карты.
+        /// </summary>
         ConsoleRender consRender = new ConsoleRender();
+        /// <summary>
+        /// Топоры, факелы и пауки на карте.
+        /// </summary>
         List<GameObject> objects = new List<GameObject>();
 
+        /// <summary>Читает и проверяет карту из файла.</summary>
+        /// <param name="filePath">Путь к файлу карты.</param>
+        /// <returns>Карта [высота, ширина].</returns>
+        /// <exception cref="Exception">Файл не найден, пуст, нет игрока, неровная ширина или недопустимый символ.</exception>
         public static char[,] LoadMap(string filePath)
         {
             // проверка на существование
@@ -66,7 +82,8 @@ namespace igra
         }
 
 
-
+        /// <summary>Создаёт игрока и объекты по символам карты.</summary>
+        /// <param name="map">Карта из <see cref="LoadMap(string)"/>.</param>
         public void LoadMap(char[,] map)
         {
             for (int y = 0; y < map.GetLength(0); y++)
@@ -95,6 +112,9 @@ namespace igra
             }
         }
 
+        /// <summary>
+        /// Загружает <c>map.txt</c> и отрисовывает карту.
+        /// </summary>
         public void Run()
         {
             // карта всегда лежит рядом с exe, независимо от того,

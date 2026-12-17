@@ -1,0 +1,510 @@
+### YamlMime:ManagedReference
+items:
+- uid: igra.ConsoleRender
+  commentId: T:igra.ConsoleRender
+  id: ConsoleRender
+  parent: igra
+  children:
+  - igra.ConsoleRender.Draw(System.Char[0:,0:],igra.Player,System.Collections.Generic.List{igra.GameObject})
+  - igra.ConsoleRender.GetSymbol(igra.GameObject)
+  langs:
+  - csharp
+  - vb
+  name: ConsoleRender
+  nameWithType: ConsoleRender
+  fullName: igra.ConsoleRender
+  type: Class
+  source:
+    remote:
+      path: igra/render.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: ConsoleRender
+    path: igra/render.cs
+    startLine: 6
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public class ConsoleRender
+    content.vb: Public Class ConsoleRender
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: igra.ConsoleRender.Draw(System.Char[0:,0:],igra.Player,System.Collections.Generic.List{igra.GameObject})
+  commentId: M:igra.ConsoleRender.Draw(System.Char[0:,0:],igra.Player,System.Collections.Generic.List{igra.GameObject})
+  id: Draw(System.Char[0:,0:],igra.Player,System.Collections.Generic.List{igra.GameObject})
+  parent: igra.ConsoleRender
+  langs:
+  - csharp
+  - vb
+  name: Draw(char[,], Player, List<GameObject>)
+  nameWithType: ConsoleRender.Draw(char[,], Player, List<GameObject>)
+  fullName: igra.ConsoleRender.Draw(char[,], igra.Player, System.Collections.Generic.List<igra.GameObject>)
+  type: Method
+  source:
+    remote:
+      path: igra/render.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: Draw
+    path: igra/render.cs
+    startLine: 8
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public void Draw(char[,] map, Player player, List<GameObject> objects)
+    parameters:
+    - id: map
+      type: System.Char[,]
+    - id: player
+      type: igra.Player
+    - id: objects
+      type: System.Collections.Generic.List{igra.GameObject}
+    content.vb: Public Sub Draw(map As Char(,), player As Player, objects As List(Of GameObject))
+  overload: igra.ConsoleRender.Draw*
+  nameWithType.vb: ConsoleRender.Draw(Char(,), Player, List(Of GameObject))
+  fullName.vb: igra.ConsoleRender.Draw(Char(,), igra.Player, System.Collections.Generic.List(Of igra.GameObject))
+  name.vb: Draw(Char(,), Player, List(Of GameObject))
+- uid: igra.ConsoleRender.GetSymbol(igra.GameObject)
+  commentId: M:igra.ConsoleRender.GetSymbol(igra.GameObject)
+  id: GetSymbol(igra.GameObject)
+  parent: igra.ConsoleRender
+  langs:
+  - csharp
+  - vb
+  name: GetSymbol(GameObject)
+  nameWithType: ConsoleRender.GetSymbol(GameObject)
+  fullName: igra.ConsoleRender.GetSymbol(igra.GameObject)
+  type: Method
+  source:
+    remote:
+      path: igra/render.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: GetSymbol
+    path: igra/render.cs
+    startLine: 48
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public char GetSymbol(GameObject obj)
+    parameters:
+    - id: obj
+      type: igra.GameObject
+    return:
+      type: System.Char
+    content.vb: Public Function GetSymbol(obj As GameObject) As Char
+  overload: igra.ConsoleRender.GetSymbol*
+references:
+- uid: igra
+  commentId: N:igra
+  name: igra
+  nameWithType: igra
+  fullName: igra
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: igra.ConsoleRender.Draw*
+  commentId: Overload:igra.ConsoleRender.Draw
+  href: igra.ConsoleRender.html#igra_ConsoleRender_Draw_System_Char_0
+  name: Draw
+  nameWithType: ConsoleRender.Draw
+  fullName: igra.ConsoleRender.Draw
+- uid: System.Char[,]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.char
+  name: char[,]
+  nameWithType: char[,]
+  fullName: char[,]
+  nameWithType.vb: Char(,)
+  fullName.vb: Char(,)
+  name.vb: Char(,)
+  spec.csharp:
+  - uid: System.Char
+    name: char
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.char
+  - name: '['
+  - name: ','
+  - name: ']'
+  spec.vb:
+  - uid: System.Char
+    name: Char
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.char
+  - name: (
+  - name: ','
+  - name: )
+- uid: igra.Player
+  commentId: T:igra.Player
+  parent: igra
+  href: igra.Player.html
+  name: Player
+  nameWithType: Player
+  fullName: igra.Player
+- uid: System.Collections.Generic.List{igra.GameObject}
+  commentId: T:System.Collections.Generic.List{igra.GameObject}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<GameObject>
+  nameWithType: List<GameObject>
+  fullName: System.Collections.Generic.List<igra.GameObject>
+  nameWithType.vb: List(Of GameObject)
+  fullName.vb: System.Collections.Generic.List(Of igra.GameObject)
+  name.vb: List(Of GameObject)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: igra.GameObject
+    name: GameObject
+    href: igra.GameObject.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: igra.GameObject
+    name: GameObject
+    href: igra.GameObject.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: igra.ConsoleRender.GetSymbol*
+  commentId: Overload:igra.ConsoleRender.GetSymbol
+  href: igra.ConsoleRender.html#igra_ConsoleRender_GetSymbol_igra_GameObject_
+  name: GetSymbol
+  nameWithType: ConsoleRender.GetSymbol
+  fullName: igra.ConsoleRender.GetSymbol
+- uid: igra.GameObject
+  commentId: T:igra.GameObject
+  parent: igra
+  href: igra.GameObject.html
+  name: GameObject
+  nameWithType: GameObject
+  fullName: igra.GameObject
+- uid: System.Char
+  commentId: T:System.Char
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.char
+  name: char
+  nameWithType: char
+  fullName: char
+  nameWithType.vb: Char
+  fullName.vb: Char
+  name.vb: Char

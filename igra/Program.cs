@@ -6,6 +6,7 @@ using System.IO;
 
 namespace igra
 {
+    /// <summary>Точка входа.</summary>
     public class Program
     {
         static void Main()
