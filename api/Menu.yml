@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: Menu
+  commentId: N:Menu
+  id: Menu
+  children:
+  - Menu.Menu
+  langs:
+  - csharp
+  - vb
+  name: Menu
+  nameWithType: Menu
+  fullName: Menu
+  type: Namespace
+  assemblies:
+  - Menu
+references:
+- uid: Menu.Menu
+  commentId: T:Menu.Menu
+  href: Menu.Menu.html
+  name: Menu
+  nameWithType: Menu
+  fullName: Menu.Menu

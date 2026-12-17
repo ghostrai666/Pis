@@ -1,14 +1,18 @@
 namespace Menu
 {
+    /// <summary>Консольное меню.</summary>
     public class Menu
     {
+        /// <summary>Пункты меню.</summary>
         private List<MenuItem> items = new List<MenuItem>();
 
+        /// <summary>Добавляет пункт в меню.</summary>
         public void Add(MenuItem item)
         {
             items.Add(item);
         }
 
+        /// <summary>Показывает меню в цикле и выполняет выбранный пункт.</summary>
         public void Run()
         {
             while (true)
@@ -48,7 +52,7 @@ namespace Menu
             }
         }
 
-        // очистка экрана не должна ронять программу, если вывод перенаправлен в файл
+        /// <summary>Очищает экран без падения при перенаправленном выводе.</summary>
         private static void ClearScreen()
         {
             try

@@ -2,7 +2,7 @@ using igra;
 
 namespace TestMenu
 {
-    // запуск игры
+    /// <summary>Пункт «Запуск игры».</summary>
     public class ItemPlay : MenuItem
     {
         public ItemPlay(string name)
@@ -22,7 +22,7 @@ namespace TestMenu
         }
     }
 
-    // выход из программы
+    /// <summary>Пункт «Выход».</summary>
     public class ItemExit : MenuItem
     {
         public ItemExit(string name)

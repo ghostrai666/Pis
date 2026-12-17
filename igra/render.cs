@@ -4,8 +4,13 @@ using System.Text;
 
 namespace igra
 {
+    /// <summary>Рисует карту в консоли.</summary>
     public class ConsoleRender
     {
+        /// <summary>Выводит область вокруг игрока в пределах его обзора.</summary>
+        /// <param name="map">Карта.</param>
+        /// <param name="player">Игрок.</param>
+        /// <param name="objects">Объекты для отображения.</param>
         public void Draw(char[,] map, Player player, List<GameObject> objects)
         {
             int radius = player.View;

@@ -1,0 +1,597 @@
+### YamlMime:ManagedReference
+items:
+- uid: igra.Player
+  commentId: T:igra.Player
+  id: Player
+  parent: igra
+  children:
+  - igra.Player.#ctor(System.Int32,System.Int32)
+  - igra.Player.HasAxe
+  - igra.Player.HasTorch
+  - igra.Player.Inventory
+  - igra.Player.View
+  langs:
+  - csharp
+  - vb
+  name: Player
+  nameWithType: Player
+  fullName: igra.Player
+  type: Class
+  source:
+    remote:
+      path: igra/Objects.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: Player
+    path: igra/Objects.cs
+    startLine: 51
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: 'public class Player : GameObject'
+    content.vb: Public Class Player Inherits GameObject
+  inheritance:
+  - System.Object
+  - igra.GameObject
+  inheritedMembers:
+  - igra.GameObject.X
+  - igra.GameObject.Y
+  - igra.GameObject.Symbol
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: igra.Player.Inventory
+  commentId: F:igra.Player.Inventory
+  id: Inventory
+  parent: igra.Player
+  langs:
+  - csharp
+  - vb
+  name: Inventory
+  nameWithType: Player.Inventory
+  fullName: igra.Player.Inventory
+  type: Field
+  source:
+    remote:
+      path: igra/Objects.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: Inventory
+    path: igra/Objects.cs
+    startLine: 53
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public List<Item> Inventory
+    return:
+      type: System.Collections.Generic.List{igra.Item}
+    content.vb: Public Inventory As List(Of Item)
+- uid: igra.Player.HasTorch
+  commentId: F:igra.Player.HasTorch
+  id: HasTorch
+  parent: igra.Player
+  langs:
+  - csharp
+  - vb
+  name: HasTorch
+  nameWithType: Player.HasTorch
+  fullName: igra.Player.HasTorch
+  type: Field
+  source:
+    remote:
+      path: igra/Objects.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: HasTorch
+    path: igra/Objects.cs
+    startLine: 54
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public bool HasTorch
+    return:
+      type: System.Boolean
+    content.vb: Public HasTorch As Boolean
+- uid: igra.Player.HasAxe
+  commentId: F:igra.Player.HasAxe
+  id: HasAxe
+  parent: igra.Player
+  langs:
+  - csharp
+  - vb
+  name: HasAxe
+  nameWithType: Player.HasAxe
+  fullName: igra.Player.HasAxe
+  type: Field
+  source:
+    remote:
+      path: igra/Objects.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: HasAxe
+    path: igra/Objects.cs
+    startLine: 55
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public bool HasAxe
+    return:
+      type: System.Boolean
+    content.vb: Public HasAxe As Boolean
+- uid: igra.Player.View
+  commentId: P:igra.Player.View
+  id: View
+  parent: igra.Player
+  langs:
+  - csharp
+  - vb
+  name: View
+  nameWithType: Player.View
+  fullName: igra.Player.View
+  type: Property
+  source:
+    remote:
+      path: igra/Objects.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: View
+    path: igra/Objects.cs
+    startLine: 56
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public int View { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property View As Integer
+  overload: igra.Player.View*
+- uid: igra.Player.#ctor(System.Int32,System.Int32)
+  commentId: M:igra.Player.#ctor(System.Int32,System.Int32)
+  id: '#ctor(System.Int32,System.Int32)'
+  parent: igra.Player
+  langs:
+  - csharp
+  - vb
+  name: Player(int, int)
+  nameWithType: Player.Player(int, int)
+  fullName: igra.Player.Player(int, int)
+  type: Constructor
+  source:
+    remote:
+      path: igra/Objects.cs
+      branch: lab5
+      repo: https://github.com/ghostrai666/Pis.git
+    id: .ctor
+    path: igra/Objects.cs
+    startLine: 58
+  assemblies:
+  - igra
+  namespace: igra
+  syntax:
+    content: public Player(int x, int y)
+    parameters:
+    - id: x
+      type: System.Int32
+    - id: y
+      type: System.Int32
+    content.vb: Public Sub New(x As Integer, y As Integer)
+  overload: igra.Player.#ctor*
+  nameWithType.vb: Player.New(Integer, Integer)
+  fullName.vb: igra.Player.New(Integer, Integer)
+  name.vb: New(Integer, Integer)
+references:
+- uid: igra
+  commentId: N:igra
+  name: igra
+  nameWithType: igra
+  fullName: igra
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: igra.GameObject
+  commentId: T:igra.GameObject
+  parent: igra
+  href: igra.GameObject.html
+  name: GameObject
+  nameWithType: GameObject
+  fullName: igra.GameObject
+- uid: igra.GameObject.X
+  commentId: F:igra.GameObject.X
+  parent: igra.GameObject
+  href: igra.GameObject.html#igra_GameObject_X
+  name: X
+  nameWithType: GameObject.X
+  fullName: igra.GameObject.X
+- uid: igra.GameObject.Y
+  commentId: F:igra.GameObject.Y
+  parent: igra.GameObject
+  href: igra.GameObject.html#igra_GameObject_Y
+  name: Y
+  nameWithType: GameObject.Y
+  fullName: igra.GameObject.Y
+- uid: igra.GameObject.Symbol
+  commentId: F:igra.GameObject.Symbol
+  parent: igra.GameObject
+  href: igra.GameObject.html#igra_GameObject_Symbol
+  name: Symbol
+  nameWithType: GameObject.Symbol
+  fullName: igra.GameObject.Symbol
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Collections.Generic.List{igra.Item}
+  commentId: T:System.Collections.Generic.List{igra.Item}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<Item>
+  nameWithType: List<Item>
+  fullName: System.Collections.Generic.List<igra.Item>
+  nameWithType.vb: List(Of Item)
+  fullName.vb: System.Collections.Generic.List(Of igra.Item)
+  name.vb: List(Of Item)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: igra.Item
+    name: Item
+    href: igra.Item.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: igra.Item
+    name: Item
+    href: igra.Item.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: igra.Player.View*
+  commentId: Overload:igra.Player.View
+  href: igra.Player.html#igra_Player_View
+  name: View
+  nameWithType: Player.View
+  fullName: igra.Player.View
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: igra.Player.#ctor*
+  commentId: Overload:igra.Player.#ctor
+  href: igra.Player.html#igra_Player__ctor_System_Int32_System_Int32_
+  name: Player
+  nameWithType: Player.Player
+  fullName: igra.Player.Player
+  nameWithType.vb: Player.New
+  fullName.vb: igra.Player.New
+  name.vb: New

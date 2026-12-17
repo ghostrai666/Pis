@@ -4,6 +4,7 @@ using System.Text;
 
 namespace igra
 {
+    /// <summary>Базовый объект на карте.</summary>
     public class GameObject
     {
         public int X;
@@ -17,6 +18,7 @@ namespace igra
         }
     }
 
+    /// <summary>Предмет, который можно подобрать.</summary>
     public class Item : GameObject
     {
         public Item(int x, int y) : base(x, y)
@@ -25,6 +27,7 @@ namespace igra
         }
     }
 
+    /// <summary>Топор (<c>*</c>).</summary>
     public class Axe : Item
     {
         public Axe(int x, int y) : base(x, y)
@@ -33,6 +36,8 @@ namespace igra
         }
     }
 
+
+    /// <summary>Факел (<c>^</c>), увеличивает обзор.</summary>
     public class Torch : Item
     {
         public Torch(int x, int y) : base(x, y)
@@ -41,6 +46,7 @@ namespace igra
         }
     }
 
+    /// <summary>Паук (<c>@</c>).</summary>
     public class Spider : GameObject
     {
         public Spider(int x, int y) : base(x, y)
@@ -49,6 +55,7 @@ namespace igra
         }
     }
 
+    /// <summary>Игрок (<c>#</c>).</summary>
     public class Player : GameObject
     {
         public List<Item> Inventory = new List<Item>();

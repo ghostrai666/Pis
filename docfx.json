@@ -1,0 +1,34 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "igra",
+          "files": ["igra.csproj"]
+        },
+        {
+          "src": "Menu",
+          "files": ["Menu.csproj"]
+        }
+      ],
+      "dest": "api"
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "src": "api",
+        "files": ["*.yml"]
+      },
+      {
+        "src": "docfx",
+        "files": ["*.md"]
+      }
+    ],
+    "dest": "docs",
+    "globalMetadata": {
+      "_appTitle": "PIS — консольная игра с ограниченным обзором",
+      "_appName": "PIS"
+    }
+  }
+}

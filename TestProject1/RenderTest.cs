@@ -18,7 +18,7 @@ namespace igra.Tests
             render.Draw(map, player, objects);            
 
 
-            Console.SetOut(oldOut);                              
+            Console.SetOut(oldOut);                          
 
             return writer.ToString().Split(Environment.NewLine, StringSplitOptions.RemoveEmptyEntries); // возвращаем строку
         }
